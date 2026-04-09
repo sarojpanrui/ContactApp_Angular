@@ -1,0 +1,68 @@
+<div class="flex justify-center">
+  <div
+    class="h-[70%] w-full rounded-2xl flex flex-col justify-center p-5 border-2 border-gray-300/70 backdrop-blur-2xl shadow-xl gap-3 md:w-[50%]"
+  >
+    <div class="flex justify-center flex-col font-StoryScript">
+      <p>Name:</p>
+      <input
+        type="text"
+        class="w-full border border-gray-400/70 rounded-2xl py-3 px-4 outline-none focus:ring-2 focus:ring-slate-400/50 text-gray-500/100"
+        [value]="name()"
+        placeholder="Enter Name"
+        (input)="name.set($event.target.value)"
+      />
+    </div>
+
+    <div class="flex justify-center flex-col font-StoryScript gap-1">
+      <p>Phone:</p>
+      <input
+        type="text"
+        class="w-full border border-gray-400/70 rounded-2xl py-3 px-4 outline-none focus:ring-2 focus:ring-slate-400/50 text-gray-500/100"
+        placeholder="Enter phone number"
+        [value]="phone()"
+        (input)="phone.set($event.target.value)"
+      />
+    </div>
+
+    <div class="flex justify-center flex-col font-StoryScript gap-1">
+      <p>Email:</p>
+      <input
+        type="text"
+        class="w-full border border-gray-400/70 rounded-2xl py-3 px-4 outline-none focus:ring-2 focus:ring-slate-400/50 text-gray-500/100"
+        placeholder="Enter Email"
+        [value]="email()"
+        (input)="email.set($event.target.value)"
+      />
+    </div>
+
+    <div class="flex justify-center flex-col font-StoryScript gap-1">
+      <p>Company:</p>
+      <input
+        type="text"
+        class="w-full border border-gray-400/70 rounded-2xl py-3 px-4 outline-none focus:ring-2 focus:ring-slate-400/50 text-gray-500/100"
+        placeholder="Enter Company"
+        [value]="company()"
+        (input)="company.set($event.target.value)"
+      />
+    </div>
+
+    <div class="flex justify-center flex-col font-StoryScript gap-1">
+      <p>Address:</p>
+      <input
+        type="text"
+        class="w-full border border-gray-400/70 rounded-2xl py-3 px-4 outline-none focus:ring-2 focus:ring-slate-400/50 text-gray-500/100"
+        placeholder="Enter Address"
+        [value]="address()"
+        (input)="address.set($event.target.value)"
+      />
+    </div>
+
+    <div class="mt-5">
+      <button
+        class="w-full border-2 p-2 rounded-2xl bg-blue-300 font-StoryScript text-white text-xl" (click)="addContact()"
+      >
+        Add
+      </button>
+    </div>
+  </div>
+</div>

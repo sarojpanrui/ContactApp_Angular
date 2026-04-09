@@ -1,3 +1,25 @@
 /* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
 
-@import 'tailwindcss';
+@font-face {
+  font-family: "Lora";
+  src: url("/fonts/Lora-VariableFont_wght.ttf") format("truetype");
+  font-weight: 600;
+}
+@font-face {
+  font-family: "Oswald";
+  src: url("/fonts/Oswald-VariableFont_wght.ttf") format("truetype");
+  font-weight: 600;
+}
+@font-face {
+  font-family: "StoryScript";
+  src: url("/fonts/StoryScript-Regular.ttf") format("truetype");
+  font-weight: 600;
+}
+
+@theme {
+  --font-lora: "Lora", serif;
+  --font-oswald:"Oswald",serif;
+  --font-StoryScript:"StoryScript";
+}
+

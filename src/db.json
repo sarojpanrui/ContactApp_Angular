@@ -1,0 +1,125 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "name": "Amit Sharma",
+      "phone": "+91 9876543210",
+      "email": "amit.sharma@example.com",
+      "company": "TechNova",
+      "address": "Salt Lake, Kolkata",
+      "favorite": true,
+      "createdAt": "2026-04-08T09:00:00Z"
+    },
+    {
+      "id": "2",
+      "name": "Priya Das",
+      "phone": "+91 9123456780",
+      "email": "priya.das@example.com",
+      "company": "Infosys",
+      "address": "New Town, Kolkata",
+      "favorite": false,
+      "createdAt": "2026-04-08T09:10:00Z"
+    },
+    {
+      "id": "3",
+      "name": "Rahul Sen",
+      "phone": "+91 9988776655",
+      "email": "rahul.sen@example.com",
+      "company": "TCS",
+      "address": "Howrah, West Bengal",
+      "favorite": true,
+      "createdAt": "2026-04-08T09:20:00Z"
+    },
+    {
+      "id": "z6rqpU7M8NA",
+      "name": "Amit Sharma",
+      "phone": "+91 9876543210",
+      "email": "amit.sharm1a@example.com",
+      "company": "TechNova",
+      "address": "Salt Lake, Kolkata",
+      "favorite": true,
+      "createdAt": "2026-04-08T09:00:00Z"
+    },
+    {
+      "id": "z33MKKG_P5g",
+      "name": "Saroj panrui",
+      "phone": "7584936772",
+      "email": "sarojpanrui@gmail.com",
+      "company": "Autem accusantium is",
+      "address": "Sint vero eum blandi",
+      "favorite": false,
+      "createdAt": "2026-04-08T08:47:11.272Z"
+    },
+    {
+      "id": "jIbj0UFUmeM",
+      "name": "Saroj",
+      "phone": "7485120369",
+      "email": "Adipisci dolor labor",
+      "company": "Qui cumque harum eaq",
+      "address": "Qui dolore veniam m",
+      "favorite": false,
+      "createdAt": "2026-04-08T10:14:11.167Z"
+    },
+    {
+      "id": "__W46t8pXO0",
+      "name": "saroj p_ph",
+      "phone": "Id quisquam accusamu",
+      "email": "Aliquam irure sed ve",
+      "company": "Sunt sunt ipsum ame",
+      "address": "Dolore laborum ullam",
+      "favorite": false,
+      "createdAt": "2026-04-08T10:15:00.599Z"
+    },
+    {
+      "id": "zIefQb1cjF4",
+      "name": "Amit Sharma",
+      "phone": "+91 9876543210",
+      "email": "amit.sharm1a@example.com",
+      "company": "TechNova",
+      "address": "Salt Lake, Kolkata",
+      "favorite": true,
+      "createdAt": "2026-04-08T09:00:00Z"
+    },
+    {
+      "id": "E0shiwmCk60",
+      "name": "saroj",
+      "phone": "Sit elit omnis com",
+      "email": "Ipsa ut omnis eu ev",
+      "company": "Dolore ipsa velit s",
+      "address": "Et tempor laboris no",
+      "favorite": false,
+      "createdAt": "2026-04-08T11:47:54.760Z"
+    },
+    {
+      "id": "eisfRrpDbbg",
+      "name": "Saroj SG",
+      "phone": "Et dolore minima del",
+      "email": "Tenetur aut eaque su",
+      "company": "Dolore adipisci erro",
+      "address": "Laboris incididunt a",
+      "favorite": false,
+      "createdAt": "2026-04-08T12:48:14.107Z"
+    },
+    {
+      "id": "-dalXAOgsSY",
+      "name": "Dolorem cupidatat ne",
+      "phone": "Duis dicta qui qui e",
+      "email": "Dolorem quos autem d",
+      "company": "Pariatur Rem ipsum",
+      "address": "Aliqua Voluptas ull",
+      "favorite": false,
+      "createdAt": "2026-04-08T13:12:25.507Z"
+    },
+    {
+      "id": "Kp7Qm2ATDg8",
+      "name": "Saroj",
+      "phone": "Sint eveniet necess",
+      "email": "Eos cillum exercita",
+      "company": "Illum blanditiis id",
+      "address": "Atque pariatur Cum ",
+      "favorite": false,
+      "createdAt": "2026-04-08T13:12:36.123Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
